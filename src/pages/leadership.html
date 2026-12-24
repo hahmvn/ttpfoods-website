@@ -3,7 +3,7 @@
 
 {% block content %}
 {% set team = [
-  ("nguyen-hoang-duong", "nguyen-hoang-duong.png", "Nguyễn Hoàng Dương", t("Chủ tịch HĐQT - Giám đốc", "Chairman of the Group")),
+  ("nguyen-hoang-duong", "nguyen-hoang-duong.jpg", "Nguyễn Hoàng Dương", t("Chủ tịch HĐQT - Giám đốc", "Chairman of the Group")),
   ("mai-khac-tung", "mai-khac-tung.png", "Mai Khắc Tùng", t("Phó Chủ tịch kiêm Phó Giám đốc điều hành", "Vice Chairman and Deputy CEO")),
   ("bui-hoang-anh", "hoang-anh.jpg", "Bùi Hoàng Anh", t("Phó Giám đốc", "Deputy Director")),
   ("vu-thuy-linh", "vu-thuy-linh.jpg", "Vũ Thùy Linh", t("Giám đốc Hành chính Nhân sự", "HR & Administration Director")),
@@ -19,7 +19,7 @@
     <ul class="team-grid">
       {% for id, img, name, role in team %}
       <li class="member reveal">
-        <div class="photo">{{ picture(img, name, cls="crop-right" if "duong" in img else "") }}</div>
+        <div class="photo">{{ picture(img, name) }}</div>
         <div class="info">
           <h3>{{ name }}</h3>
           <div class="role">{{ role }}</div>
